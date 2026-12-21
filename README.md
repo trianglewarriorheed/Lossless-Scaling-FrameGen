@@ -30,4 +30,4 @@ To get the latest version of the utility, please visit the releases page:
 👉 **[Download from Releases](../../releases)**
 
 Simply download the latest archive, extract it to your preferred location, and follow the setup instructions to start boosting your game performance today.
-       
+        
